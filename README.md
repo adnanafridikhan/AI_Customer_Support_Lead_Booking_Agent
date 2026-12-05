@@ -2,7 +2,12 @@
 
 **An AI-powered customer assistant built with n8n and OpenAI GPT-4o that answers customer inquiries, retrieves service pricing, captures leads, checks appointment availability, and books meetings.**
 
-<img width="1536" height="1024" alt="banner" src="https://github.com/user-attachments/assets/2f080edc-fb12-4582-a09a-1e397fc89eb0" />
+
+
+https://github.com/user-attachments/assets/3b9d8d85-9b7c-4faf-b3c5-13eb49694178
+
+
+
 
 ## Project Overview
 
@@ -16,6 +21,9 @@ This workflow connects a customer-facing chat interface to an n8n AI agent power
 - **Calendar availability:** Checks Google Calendar before proposing or confirming meeting slots.
 - **Appointment booking:** Creates a Google Calendar event after the customer agrees to an available slot.
 - **Conversation memory:** Uses n8n memory to maintain context during customer interactions.
+
+<img width="1536" height="1024" alt="banner" src="https://github.com/user-attachments/assets/2f080edc-fb12-4582-a09a-1e397fc89eb0" />
+
 
 ## Workflow Architecture
 
